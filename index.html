@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarvis Privacy Policy</title>
+<style>
+  :root{
+    --bg:#f7f5f1; --fg:#15161a; --muted:#5b5e66; --accent:#3454d1; --line:#e1ddd4; --card:#ffffff;
+    --font-display:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0f1016; --fg:#eceef2; --muted:#9a9ea8; --accent:#8099ff; --line:#272932; --card:#171922;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0; padding:0;}
+  body{
+    background:var(--bg); color:var(--fg); font-family:var(--font-body); line-height:1.65;
+    padding:0 16px;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding-block:3.5rem 4rem;}
+  .wordmark{font-family:var(--font-display); font-weight:700; font-size:1rem; letter-spacing:-.01em; margin-bottom:2rem;}
+  .wordmark span{color:var(--accent);}
+  h1{
+    font-family:var(--font-display); font-weight:600; font-size:clamp(1.8rem,5vw,2.3rem);
+    margin:0 0 .5rem; letter-spacing:-0.01em;
+  }
+  .updated{color:var(--muted); font-size:.86rem; margin:0 0 2rem;}
+  h2{
+    font-family:var(--font-display); font-weight:600; font-size:1.15rem;
+    margin:2.2rem 0 .8rem;
+  }
+  p{margin:0 0 1rem;}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.2rem 1.4rem;
+    margin-bottom:1.6rem; font-size:.92rem;
+  }
+  table{width:100%; border-collapse:collapse; font-size:.86rem; margin:0 0 1rem;}
+  th, td{text-align:left; padding:.6rem .7rem; border-bottom:1px solid var(--line); vertical-align:top;}
+  th{color:var(--muted); font-weight:600; font-size:.74rem; text-transform:uppercase; letter-spacing:.05em;}
+  ul{padding-left:1.2rem; margin:0 0 1rem;}
+  li{margin-bottom:.4rem;}
+  a{color:var(--accent);}
+  footer{
+    margin-top:3rem; padding-top:1.2rem; border-top:1px solid var(--line);
+    font-size:.8rem; color:var(--muted);
+  }
+  @media (max-width:600px){
+    table, thead, tbody, th, td, tr{display:block;}
+    th{display:none;}
+    td{border:none; padding:.3rem 0;}
+    tr{margin-bottom:1rem; padding-bottom:1rem; border-bottom:1px solid var(--line);}
+    td:before{content: attr(data-label); display:block; font-size:.7rem; text-transform:uppercase; color:var(--muted); letter-spacing:.05em; margin-bottom:.2rem;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="wordmark">JARVIS<span>.</span></div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 8, 2026</p>
+
+  <p>This privacy policy explains what data Jarvis ("the App") accesses, how it is used, and where it is
+    stored.</p>
+
+  <div class="card">
+    Jarvis is developed by <strong>Rohan &amp; Taksh</strong> ("we", "us").
+    Contact: <a href="mailto:mr.rohanmehra19@gmail.com">mr.rohanmehra19@gmail.com</a>
+  </div>
+
+  <h2>What Jarvis can access, and why</h2>
+  <table>
+    <thead><tr><th>Data / permission</th><th>Why Jarvis uses it</th><th>Where it goes</th></tr></thead>
+    <tbody>
+      <tr>
+        <td data-label="Data / permission">Microphone</td>
+        <td data-label="Why">To hear your spoken commands (optional &mdash; you can use text instead)</td>
+        <td data-label="Where it goes">Sent to the AI provider only when processing a command; never recorded to a file unless you explicitly enroll a voice profile for voice-lock</td>
+      </tr>
+      <tr>
+        <td data-label="Data / permission">Webcam</td>
+        <td data-label="Why">For "what do you see" / face recognition features &mdash; only when you explicitly ask for it, and continuous camera-watch mode specifically asks for your confirmation before it starts</td>
+        <td data-label="Where it goes">Sent to the AI provider's vision model when you ask Jarvis to describe what it sees; face recognition data is stored only on your own PC</td>
+      </tr>
+      <tr>
+        <td data-label="Data / permission">Screen contents</td>
+        <td data-label="Why">To read/describe what's on your screen when you ask, or during an explicit screen-watch session</td>
+        <td data-label="Where it goes">Sent to the AI provider only when you ask Jarvis to look at or describe the screen</td>
+      </tr>
+      <tr>
+        <td data-label="Data / permission">Phone (via USB/Wi-Fi debugging, optional)</td>
+        <td data-label="Why">To let you control your Android phone by voice (answer calls, send messages, open apps) &mdash; entirely opt-in, requires you to manually enable USB debugging on your own phone</td>
+        <td data-label="Where it goes">Commands are sent directly from your PC to your own phone; nothing about your phone is sent anywhere else</td>
+      </tr>
+      <tr>
+        <td data-label="Data / permission">Your typed/spoken requests</td>
+        <td data-label="Why">To generate a response</td>
+        <td data-label="Where it goes">Sent to the configured third-party AI provider (OpenRouter, and the underlying model it routes to). See <a href="https://openrouter.ai/privacy">OpenRouter's privacy policy</a> for how they handle that data</td>
+      </tr>
+      <tr>
+        <td data-label="Data / permission">Your OpenRouter API key</td>
+        <td data-label="Why">To authenticate your own AI requests</td>
+        <td data-label="Where it goes">Stored only in this PC's own operating-system credential store (Windows Credential Manager), never transmitted anywhere except directly to OpenRouter as part of your own requests, never included in the app itself</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>What is stored locally on your own PC (never uploaded anywhere by us)</h2>
+  <ul>
+    <li>A log of recent errors, for the self-review/self-repair feature</li>
+    <li>Your habit/usage patterns (which features you use and when), used only to make Jarvis's own suggestions more relevant to you</li>
+    <li>Any macros, reminders, or notes you create</li>
+    <li>Your voice profile, if you set up voice-lock (so Jarvis can tell your voice from someone else's)</li>
+    <li>A face profile, only if you explicitly use the "learn my face" feature</li>
+  </ul>
+  <p>None of the above local files are sent to us, sold, or shared with any third party. They exist only in
+    your own user folder on your own PC, and you can delete them at any time by deleting those files
+    directly.</p>
+
+  <h2>Third-party services</h2>
+  <p>Jarvis sends your commands/questions to <a href="https://openrouter.ai">OpenRouter</a>, which in turn
+    routes them to the underlying AI model. We do not control, and are not responsible for, how OpenRouter
+    or that model provider retains or uses that data &mdash; please review their own privacy policies
+    directly.</p>
+  <p>If you connect Jarvis to an optional local AI model (Ollama) running entirely on your own PC, nothing
+    leaves your machine for that path at all.</p>
+
+  <h2>Data we (the developer) collect ourselves</h2>
+  <p>We do not collect any analytics, telemetry, or usage data ourselves. We have no server, and no access
+    to anything you say to Jarvis or anything stored on your PC. If this changes in a future version (for
+    example, adding crash reporting), this section will be updated to describe exactly what is
+    collected.</p>
+
+  <h2>Children's privacy</h2>
+  <p>Jarvis is not directed at children and we do not knowingly collect data from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>We may update this policy from time to time. The "Last updated" date at the top will reflect the most
+    recent change.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:mr.rohanmehra19@gmail.com">mr.rohanmehra19@gmail.com</a></p>
+
+  <footer>&copy; 2026 Rohan &amp; Taksh. Jarvis is an independent project.</footer>
+</div>
+</body>
+</html>
